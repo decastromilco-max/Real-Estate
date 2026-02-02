@@ -1,0 +1,17 @@
+public class Main {
+    public static void main(String[] args) {
+
+        Broker broker = new Broker("Milco De Castro", 5);
+        Developer developer = new Developer("8990 holdings inc Developers", 5000000);
+        Buyer buyer = new Buyer("Maria Santos", "Condominium");
+
+        System.out.println(broker.findClient());
+        System.out.println(broker.transact());
+
+        System.out.println(developer.planning());
+        System.out.println(developer.designing());
+
+        System.out.println(buyer.negotiateWithBroker());
+        System.out.println(buyer.signContract());
+    }
+}
