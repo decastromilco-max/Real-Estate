@@ -1,0 +1,18 @@
+public class Developer extends RealEstate {
+
+    public String developerName;
+    public double budget;
+
+    public Developer(String developerName, double budget) {
+        this.developerName = developerName;
+        this.budget = budget;
+    }
+
+    public String planning() {
+        return developerName + " is planning a project.";
+    }
+
+    public String designing() {
+        return developerName + " is designing properties.";
+    }
+}
