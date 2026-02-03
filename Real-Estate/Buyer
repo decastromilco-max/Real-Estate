@@ -1,0 +1,17 @@
+public class Buyer RealEstate {
+
+    public String buyerName;
+    public String inspectProperties;
+
+    public Buyer(String buyerName, String inspectProperties) {
+        this.buyerName = buyerName;
+        this.inspectProperties = inspectProperties;
+    }
+
+    public String signContract() {
+        return buyerName + " signed the contract.";
+    }
+
+    public String negotiateWithBroker() {
+        return buyerName + " is negotiating with the broker.";
+    }
