@@ -1,0 +1,17 @@
+public String brokerName;
+public int yearOfExperience;
+
+    public Broker(String brokerName, int yearOfExperience) {
+        this.brokerName = brokerName;
+        this.yearOfExperience = yearOfExperience;
+    }
+
+    public String findClient() {
+        return brokerName + " is finding clients.";
+    }
+
+    public String transact() {
+        return brokerName + " is transacting a deal.";
+    }
+
+}
