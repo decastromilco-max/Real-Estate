@@ -1,4 +1,4 @@
-public class Developer extends RealEstate {
+public class Developer {
 
     public String developerName;
     public double budget;
